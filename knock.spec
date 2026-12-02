@@ -1,14 +1,14 @@
 Summary:	Open connection through firewall on specified signal
 Name:		knock
 Version:	0.5
-Release:	14
+Release:	15
 Source0:	http://www.zeroflux.org/knock/files/%{name}-%{version}.tar.bz2
 Source1:	knockd.service
 Source2:	knockd.logrotate
 Patch0:   knock-0.5-limits.h.fix.diff
 License:	GPLv2+
 Group:		Networking/Other
-URL:		https://www.zeroflux.org/knock/
+URL:		https://github.com/jvinet/knock
 BuildRequires:	autoconf
 BuildRequires:	automake
 BuildRequires:	libtool-base
